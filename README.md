@@ -2,7 +2,7 @@
 
 A private, file-based workspace for a travel-planning agent. It combines traveler preferences, research notes, route decisions, and trip deliverables in a wiki that can be reused and updated over time.
 
-This repository is an agent-and-knowledge-base scaffold, not a running application. Use it with an LLM agent that can read and write repository files and, when needed, research current sources online.
+This repository is an agent-and-knowledge-base scaffold, not a running application. Use it with an LLM agent that can read and write repository files and, when needed, research current sources online, and the LLM agent id required to use concise language and sacrifice grammar for its replies.
 
 ## Start here
 
